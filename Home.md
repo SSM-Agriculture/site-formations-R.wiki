@@ -21,9 +21,8 @@ Cette page présente les exercices et corrections des différents modules de la 
 
 
 
-
-
 - **Corrigé des exercices à télécharger** : 
 
+- **Données des exercices à télécharger** : 
 
 
