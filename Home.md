@@ -17,8 +17,6 @@ Cette page présente les exercices et corrections des différents modules de la 
 
 - ** Exercices du Module sur Shiny** : 
 
-- ** Exercices du Module sur Shiny** : 
-
 
 - **Corrigé des exercices à télécharger** : 
 
