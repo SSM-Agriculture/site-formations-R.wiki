@@ -1,31 +1,32 @@
-### Cette page présente les exercices et corrections des différents modules de la formation R-perfectionnement.
+**Cette page présente les exercices et corrections des différents modules de la formation R-perfectionnement.**  
 
-- **Exercices du Module sur les Rappels et compléments** : 
+- Exercices du Module sur les Rappels et compléments : 
 [Enonce_exercices_Module_rappels.odt](https://github.com/user-attachments/files/18476240/Enonce_exercices_Module_rappels.odt)
 
-- **Exercices du Module sur les Fonctions** : 
+- Exercices du Module sur les Fonctions : 
 [Enonce_exercices_Module_fonctions.odt](https://github.com/user-attachments/files/18476333/Enonce_exercices_Module_fonctions.odt)
 
 
-- **Exercices du Module sur Quarto** : 
+- Exercices du Module sur Quarto : 
 
-- **Exercices du Module sur les graphiques** : 
+- Exercices du Module sur les graphiques : 
 [Enonce_exercices_Module_graphiques.odt](https://github.com/user-attachments/files/18476252/Enonce_exercices_Module_graphiques.odt)
 
-- **Exercices du Module sur la cartographie** : 
+- Exercices du Module sur la cartographie : 
 
-- **Exercices du Module sur la format Parquet** : 
+- Exercices du Module sur la format Parquet : 
 
-- **Exercices du Module sur Shiny** : 
+- Exercices du Module sur Shiny : 
 [Enonce_exercices_Module_Shiny.odt](https://github.com/user-attachments/files/18476234/Enonce_exercices_Module_Shiny.odt)
 
-### ## Corrigés des exercices des différents modules à télécharger
-- **Corrigés des exercices des modules :  Rappels , Fonctions, Shiny, Graphiques** : 
+**Corrigés des exercices des différents modules à télécharger** 
+
+- Corrigés des exercices des modules :  Rappels , Fonctions, Shiny, Graphiques : 
 [corriges_exercices.zip](https://github.com/user-attachments/files/18476579/corriges_exercices.zip)
 
 
-### ## Données des exercices à télécharger
+**Données des exercices à télécharger**
 
-- **Données des exercices à télécharger** : 
+- Données des exercices à télécharger : 
 [donnees_exercices.zip](https://github.com/user-attachments/files/18476611/donnees_exercices.zip)
 
