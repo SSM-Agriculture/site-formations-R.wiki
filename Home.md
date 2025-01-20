@@ -20,7 +20,7 @@
 [Enonce_exercices_Module_Shiny.odt](https://github.com/user-attachments/files/18476234/Enonce_exercices_Module_Shiny.odt)
 
 ## Corrigés des exercices des différents modules à télécharger
-- **Corrigé des exercices des modules :  Rappels , Fonctions, Shiny, Graphiques ** : 
+- **Corrigés des exercices des modules :  Rappels , Fonctions, Shiny, Graphiques ** : 
 [corriges_exercices.zip](https://github.com/user-attachments/files/18476579/corriges_exercices.zip)
 
 
@@ -28,4 +28,5 @@
 
 - **Données des exercices à télécharger** : 
 
+[donnees_exercices.zip](https://github.com/user-attachments/files/18476611/donnees_exercices.zip)
 
