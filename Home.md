@@ -5,8 +5,6 @@ Cette page présente les exercices et corrections des différents modules de la 
 
 - ** Exercices du Module sur les Fonctions** : 
 
-- ** Exercices du Module sur les Fonctions** : 
-
 - ** Exercices du Module sur Quarto** : 
 
 - ** Exercices du Module sur les graphiques** : 
