@@ -1,5 +1,15 @@
 ## Formation R initiation
 
+- Enoncés des exercices :
+[Enonces_exercices_initiation.zip](https://github.com/user-attachments/files/18480402/Enonces_exercices_initiation.zip)
+
+- Corrigés des exercices :
+[corriges_exercices_initiation.zip](https://github.com/user-attachments/files/18480400/corriges_exercices_initiation.zip)
+
+- Données des exercices : 
+[donnees_exercices_initiation.zip](https://github.com/user-attachments/files/18480401/donnees_exercices_initiation.zip)
+
+
 ## Formation R perfectionnement
 
 **Cette page présente les exercices et corrections des différents modules de la formation R perfectionnement.**  
