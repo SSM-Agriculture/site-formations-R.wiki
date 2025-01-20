@@ -10,6 +10,8 @@ Cette page présente les exercices et corrections des différents modules de la 
 - ** Exercices du Module sur Quarto** : 
 
 - ** Exercices du Module sur les graphiques** : 
+[Enonce_exercices_graphiques.odt](https://github.com/user-attachments/files/18476030/Enonce_exercices_graphiques.odt)
+
 
 - ** Exercices du Module sur la cartographie** : 
 
