@@ -17,6 +17,8 @@ Cette page présente les exercices et corrections des différents modules de la 
 - ** Exercices du Module sur la format Parquet** : 
 
 - ** Exercices du Module sur Shiny** : 
+[Exercice_Module_Shiny.odt](https://github.com/user-attachments/files/18476160/Exercice_Module_Shiny.odt)
+
 
 
 - **Corrigé des exercices à télécharger** : 
