@@ -19,8 +19,11 @@
 - **Exercices du Module sur Shiny** : 
 [Enonce_exercices_Module_Shiny.odt](https://github.com/user-attachments/files/18476234/Enonce_exercices_Module_Shiny.odt)
 
+## Corrigés des exercices des différents modules à télécharger
+- **Corrigé des exercices module Rappels** : 
 
-- **Corrigé des exercices à télécharger** : 
+
+## Données des exercices à télécharger
 
 - **Données des exercices à télécharger** : 
 
