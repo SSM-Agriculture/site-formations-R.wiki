@@ -36,8 +36,8 @@
 
 **Corrigés des exercices des différents modules à télécharger** 
 
-- Corrigés des exercices des modules :  Rappels , Fonctions, Shiny, Graphiques : 
-[corriges_exercices.zip](https://github.com/user-attachments/files/18476579/corriges_exercices.zip)
+- Corrigés des exercices des modules :  Rappels , Fonctions, Parquet, Shiny, Graphiques : 
+[corriges_exercices.zip](https://github.com/user-attachments/files/18519005/corriges_exercices.zip)
 
 
 **Données des exercices à télécharger**
