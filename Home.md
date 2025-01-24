@@ -45,3 +45,8 @@
 - Données des exercices à télécharger : 
 [donnees_exercices.zip](https://github.com/user-attachments/files/18476611/donnees_exercices.zip)
 
+## Comment contribuer ?
+
+Un rapide tutoriel est disponible ici : 
+[Tuto - Comment contribuer.pdf](https://github.com/user-attachments/files/18537156/Tuto.-.Comment.contribuer.pdf)
+
