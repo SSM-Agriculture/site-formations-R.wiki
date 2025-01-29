@@ -24,7 +24,7 @@
 - Exercices du module sur Quarto : 
 
 - Exercices du module sur les graphiques : 
-[Enonce_exercices_Module_graphiques.odt](https://github.com/user-attachments/files/18476252/Enonce_exercices_Module_graphiques.odt)
+[Enonce_exercices_Module_graphiques.odt](https://github.com/user-attachments/files/18590993/Enonce_exercices_Module_graphiques.odt)
 
 - Exercices du module sur la cartographie : 
 
