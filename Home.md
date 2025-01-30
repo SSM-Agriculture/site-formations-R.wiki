@@ -7,7 +7,7 @@
 [corriges_exercices_initiation.zip](https://github.com/user-attachments/files/18480400/corriges_exercices_initiation.zip)
 
 - Données des exercices : 
-[donnees_exercices_initiation.zip](https://github.com/user-attachments/files/18480401/donnees_exercices_initiation.zip)
+
 
 
 ## Formation R perfectionnement
@@ -43,7 +43,7 @@
 **Données des exercices à télécharger**
 
 - Données des exercices à télécharger : 
-[donnees_exercices.zip](https://github.com/user-attachments/files/18590794/donnees_exercices.zip)
+[donnees_exercices.zip](https://github.com/user-attachments/files/18601281/donnees_exercices.zip)
 
 ## Comment contribuer ?
 
