@@ -31,7 +31,7 @@
 [Enonce_exercices_Module_parquet.odt](https://github.com/user-attachments/files/18518973/Enonce_exercices_Module_parquet.odt)
 
 - Exercices du module sur Shiny : 
-[Enonce_exercices_Module_Shiny.odt](https://github.com/user-attachments/files/18476234/Enonce_exercices_Module_Shiny.odt)
+[Enonce_exercices_Module_shiny.odt](https://github.com/user-attachments/files/18604487/Enonce_exercices_Module_shiny.odt)
 
 **Corrigés des exercices des différents modules à télécharger** 
 
