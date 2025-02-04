@@ -9,6 +9,9 @@
 - Données des exercices : 
 [donnees_exercices_initiation.zip](https://github.com/user-attachments/files/18601450/donnees_exercices_initiation.zip)
 
+- Mémo - cheatsheet de la formation initiation
+[memo_formation_r_initiation.pptx](https://github.com/user-attachments/files/18657923/memo_formation_r_initiation.pptx)
+
 ## Formation R perfectionnement
 
 **Cette page présente les exercices et corrections des différents modules de la formation R perfectionnement.**  
