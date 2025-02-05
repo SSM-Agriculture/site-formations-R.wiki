@@ -43,7 +43,7 @@
 **Données des exercices à télécharger**
 
 - Données des exercices à télécharger : 
-[donnees_exercices.zip](https://github.com/user-attachments/files/18601281/donnees_exercices.zip)
+[donnees_exercices.zip](https://github.com/user-attachments/files/18675472/donnees_exercices.zip)
 
 ## Comment contribuer ?
 
