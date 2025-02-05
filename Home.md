@@ -17,11 +17,10 @@
 **Cette page présente les exercices et corrections des différents modules de la formation R perfectionnement.**  
 
 - Exercices du module sur les Rappels et compléments : 
-[Enonce_exercices_Module_rappels.odt](https://github.com/user-attachments/files/18476240/Enonce_exercices_Module_rappels.odt)
+[Enonce_exercices_Module_rappels.odt](https://github.com/user-attachments/files/18674254/Enonce_exercices_Module_rappels.odt)
 
 - Exercices du module sur les Fonctions : 
 [Enonce_exercices_Module_fonctions.odt](https://github.com/user-attachments/files/18476333/Enonce_exercices_Module_fonctions.odt)
-
 
 - Exercices du module sur Quarto : 
 
