@@ -49,13 +49,13 @@
 
 Attention, ces documents ne sont pas forcément à jour des toutes dernières modifications apportées sur les versions html déployées sur github.
 
-- Module sur les rappels et les compléments :  
-- Module sur les fonctions : 
-- Module sur Quarto : 
-- Module sur les graphiques : 
-- Module sur la cartographie : 
-- Module sur le format Parquet :  
-- Module sur Shiny : 
+- Module sur les rappels et les compléments :  [Diaporama_module_rappels.pdf](https://github.com/user-attachments/files/18688703/Diaporama_module_rappels.pdf)
+- Module sur les fonctions : [Diaporama_module_fonctions.pdf](https://github.com/user-attachments/files/18688697/Diaporama_module_fonctions.pdf)
+- Module sur Quarto : [Diaporama_module_quarto.pdf](https://github.com/user-attachments/files/18688682/Diaporama_module_quarto.pdf)
+- Module sur les graphiques : [Diaporama_module_graphiques.pdf](https://github.com/user-attachments/files/18688680/Diaporama_module_graphiques.pdf)
+- Module sur la cartographie : [Diaporama_module_cartographie.pdf](https://github.com/user-attachments/files/18688686/Diaporama_module_cartographie.pdf)
+- Module sur le format Parquet : [Diaporama_module_parquet.pdf](https://github.com/user-attachments/files/18688691/Diaporama_module_parquet.pdf)
+- Module sur Shiny : [Diaporama_module_shiny.pdf](https://github.com/user-attachments/files/18688693/Diaporama_module_shiny.pdf)
 
 ## Comment contribuer ?
 
