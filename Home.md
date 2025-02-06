@@ -22,8 +22,7 @@
 - Exercices du module sur les Fonctions : 
 [Enonce_exercices_Module_fonctions.odt](https://github.com/user-attachments/files/18476333/Enonce_exercices_Module_fonctions.odt)
 
-- Exercices du module sur Quarto : 
-
+- Exercices et corrigés du module sur Quarto : [Enoncés et corrigés du module Quarto](https://ssm-agriculture.github.io/Formation-R-perf-03-quarto/exercices/exercices_corriges_quarto.html)
 - Exercices du module sur les graphiques : 
 [Enonce_exercices_Module_graphiques.odt](https://github.com/user-attachments/files/18590993/Enonce_exercices_Module_graphiques.odt)
 
