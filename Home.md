@@ -27,7 +27,7 @@
 - Exercices du module sur les graphiques : 
 [Enonce_exercices_Module_graphiques.odt](https://github.com/user-attachments/files/18590993/Enonce_exercices_Module_graphiques.odt)
 
-- Exercices du module sur la cartographie : 
+- Exercices du module sur la cartographie : Les exercices sont directement dans le module Cartographie Chapitre 9
 
 - Exercices du module sur la format Parquet : 
 [Enonce_exercices_Module_parquet.odt](https://github.com/user-attachments/files/18518973/Enonce_exercices_Module_parquet.odt)
