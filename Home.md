@@ -45,6 +45,18 @@
 - Données des exercices à télécharger : 
 [donnees_exercices.zip](https://github.com/user-attachments/files/18675472/donnees_exercices.zip)
 
+## Diaporamas en version pdf (imprimable)
+
+Attention, ces documents ne sont pas forcément à jour des toutes dernières modifications apportées sur les versions html déployées sur github.
+
+- Module sur les rappels et les compléments :  
+- Module sur les fonctions : 
+- Module sur Quarto : 
+- Module sur les graphiques : 
+- Module sur la cartographie : 
+- Module sur le format Parquet :  
+- Module sur Shiny : 
+
 ## Comment contribuer ?
 
 Un rapide tutoriel est disponible ici : 
