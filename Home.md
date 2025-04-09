@@ -61,6 +61,9 @@ Attention, ces documents ne sont pas forcément à jour des toutes dernières mo
 - Module sur le format Parquet : [Diaporama_module_parquet.pdf](https://github.com/SSM-Agriculture/formation-R-perf-06-parquet/raw/main/diaporama_pdf/Diaporama_modules_parquet.pdf)
 - Module sur Shiny : [Diaporama_module_shiny.pdf](https://github.com/SSM-Agriculture/formation-R-perf-07-shiny/raw/master/diaporama_pdf/Diaporama_modules_shiny.pdf)
 
+## Formation Git 
+- Cliquer sur le lien si vous chercher le **[Wiki du module Fromation GIT](https://github.com/SSM-Agriculture/formation-git/wiki)** 
+
 ## Comment contribuer ?
 
 Un rapide tutoriel est disponible ici : 
