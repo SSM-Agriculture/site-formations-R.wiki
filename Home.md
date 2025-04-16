@@ -1,6 +1,5 @@
 ## Formation Les fondamentaux de la programmation
-- Enoncés et corrigés des exercices :
-[Supform_Exos_Fondam_progr.pptx](https://github.com/user-attachments/files/18940311/Supform_Exos_Fondam_progr.pptx)
+- Enoncés et corrigés des exercices : à venir
 
 ## Formation R initiation
 
