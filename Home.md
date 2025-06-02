@@ -51,6 +51,7 @@
 
 Attention, ces documents ne sont pas forcément à jour des toutes dernières modifications apportées sur les versions html déployées sur github.
 
+- Formation Cerise / Prise en main des outils de traitement de données : [Diaporama Cerise](https://github.com/SSM-Agriculture/formation-cerise/raw/master/diaporama_pdf/Diaporama_module_cerise.pdf)
 - Formation initiation : [Diaporama initiation](https://github.com/SSM-Agriculture/formation-R-initiation/raw/master/diaporama_pdf/Diaporama_initiation.pdf)
 - Module sur les rappels et les compléments :  [Diaporama_module_rappels.pdf](https://github.com/SSM-Agriculture/formation-R-perf-01-rappels/raw/main/diaporama_pdf/Diaporama_modules_rappels.pdf)
 - Module sur les fonctions : [Diaporama_module_fonctions.pdf](https://github.com/SSM-Agriculture/formation-R-perf-02-fonctions/raw/main/diaporama_pdf/Diaporama_modules_fonctions.pdf)
