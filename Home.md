@@ -1,4 +1,4 @@
-## Formation Les fondamentaux de la programmation
+## Formation les fondamentaux de la programmation
 - Enoncés et corrigés des exercices : à venir
 
 ## Formation R initiation
