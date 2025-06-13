@@ -1,5 +1,6 @@
 ## Formation les fondamentaux de la programmation
-- Enoncés et corrigés des exercices : à venir
+- Enoncés des exercices : à venir
+- Corrigés des exercices 9 et 10 (programme R) : [exos_9_10_form_fondamentaux.zip](https://github.com/user-attachments/files/20727788/exos_9_10_form_fondamentaux.zip)
 
 ## Formation R initiation
 
