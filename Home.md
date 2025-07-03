@@ -61,6 +61,7 @@ Attention, ces documents ne sont pas forcément à jour des toutes dernières mo
 - Module sur les graphiques : [Diaporama_module_graphiques.pdf](https://github.com/SSM-Agriculture/formation-R-perf-04-graphiques/raw/main/diaporama_pdf/Diaporama_modules_graphiques.pdf)
 - Module sur la cartographie : [Diaporama_module_cartographie.pdf](https://github.com/SSM-Agriculture/formation-R-perf-05-cartographie/raw/master/diaporama_pdf/Diaporama_modules_cartographie.pdf)
 - Module sur le format Parquet : [Diaporama_module_parquet.pdf](https://github.com/SSM-Agriculture/formation-R-perf-06-parquet/raw/main/diaporama_pdf/Diaporama_modules_parquet.pdf)
+- Module sur le débogage : [Diaporama_module_debogage.pdf](https://github.com/SSM-Agriculture/formation_debug/raw/main/diaporama_pdf/Diaporama_debug.pdf)
 - Module sur Shiny : [Diaporama_module_shiny.pdf](https://github.com/SSM-Agriculture/formation-R-perf-07-shiny/raw/master/diaporama_pdf/Diaporama_modules_shiny.pdf)
 
 ## Formation Git 
