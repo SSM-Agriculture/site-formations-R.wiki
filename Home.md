@@ -35,7 +35,7 @@
 - Exercices du module sur la format Parquet : 
 [Enonce_exercices_Module_parquet.odt](https://github.com/user-attachments/files/18518973/Enonce_exercices_Module_parquet.odt)
 
-- Exercices du module debugging/débogage : [Enonces_exercices_Module_debogage.docx](https://github.com/user-attachments/files/21120480/Enonces_exercices.docx)
+- Exercices du module debugging/débogage : [Enonces_exercices_Module_debogage.docx](https://github.com/user-attachments/files/21123290/Enonces_exercices.docx)
 
 - Exercices du module sur Shiny : 
 [Enonce_exercices_Module_shiny.odt](https://github.com/user-attachments/files/18604487/Enonce_exercices_Module_shiny.odt)
