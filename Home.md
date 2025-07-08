@@ -30,10 +30,12 @@
 - Exercices du module sur les graphiques : 
 [Enonce_exercices_Module_graphiques.odt](https://github.com/user-attachments/files/18590993/Enonce_exercices_Module_graphiques.odt)
 
-- Exercices du module sur la cartographie : Les exercices sont directement dans le module Cartographie Chapitre 9
+- Exercices du module sur la cartographie : *Les exercices sont directement dans le module Cartographie Chapitre 9*
 
 - Exercices du module sur la format Parquet : 
 [Enonce_exercices_Module_parquet.odt](https://github.com/user-attachments/files/18518973/Enonce_exercices_Module_parquet.odt)
+
+- Exercices du module debugging/débogage : [Enonces_exercices_Module_debogage.docx](https://github.com/user-attachments/files/21120480/Enonces_exercices.docx)
 
 - Exercices du module sur Shiny : 
 [Enonce_exercices_Module_shiny.odt](https://github.com/user-attachments/files/18604487/Enonce_exercices_Module_shiny.odt)
