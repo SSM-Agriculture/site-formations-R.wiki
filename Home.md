@@ -59,7 +59,7 @@ Attention, ces documents ne sont pas forcément à jour des toutes dernières mo
 - Formation initiation : [Diaporama initiation](https://github.com/SSM-Agriculture/formation-R-initiation/raw/master/diaporama_pdf/Diaporama_initiation.pdf)
 - Module sur les rappels et les compléments :  [Diaporama_module_rappels.pdf](https://github.com/SSM-Agriculture/formation-R-perf-01-rappels/raw/main/diaporama_pdf/Diaporama_modules_rappels.pdf)
 - Module sur les fonctions : [Diaporama_module_fonctions.pdf](https://github.com/SSM-Agriculture/formation-R-perf-02-fonctions/raw/main/diaporama_pdf/Diaporama_modules_fonctions.pdf)
-- Module sur Quarto : [Diaporama_module_quarto.pdf](https://github.com/user-attachments/files/18688682/Diaporama_module_quarto.pdf)
+- Module sur Quarto : [Formation_quarto.pdf](https://github.com/user-attachments/files/22888421/Formation_quarto.pdf)
 - Module sur les graphiques : [Diaporama_module_graphiques.pdf](https://github.com/SSM-Agriculture/formation-R-perf-04-graphiques/raw/main/diaporama_pdf/Diaporama_modules_graphiques.pdf)
 - Module sur la cartographie : [Diaporama_module_cartographie.pdf](https://github.com/SSM-Agriculture/formation-R-perf-05-cartographie/raw/master/diaporama_pdf/Diaporama_modules_cartographie.pdf)
 - Module sur le format Parquet : [Diaporama_module_parquet.pdf](https://github.com/SSM-Agriculture/formation-R-perf-06-parquet/raw/main/diaporama_pdf/Diaporama_modules_parquet.pdf)
